@@ -1,0 +1,8 @@
+streamlit
+pandas
+pypdf
+pdf2docx
+Pillow
+img2pdf
+openpyxl
+watchdog

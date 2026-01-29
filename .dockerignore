@@ -1,0 +1,17 @@
+# Ignorar Git e configurações de IDE
+.git
+.vscode
+.idea
+.gitignore
+.dockerignore
+
+# Ignorar ambientes virtuais locais (o container cria o dele)
+venv
+.venv
+env
+__pycache__
+
+# Ignorar arquivos temporários ou de saída
+*.zip
+*.pdf
+*.docx

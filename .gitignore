@@ -1,0 +1,43 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.manifest
+*.spec
+
+# --- Ambientes Virtuais (VENV) ---
+# É crucial não enviar isso, pois é enorme e específico da sua máquina
+venv/
+.venv/
+env/
+.env/
+
+# --- Variáveis de Ambiente e Segredos ---
+.env
+.streamlit/secrets.toml
+
+# --- IDEs e Editores ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- Docker ---
+# Não precisamos versionar logs ou erros locais do docker
+docker-compose.override.yml
+
+# --- Arquivos Gerados/Temporários do Projeto ---
+# Caso você baixe um zip ou coloque um pdf na pasta para testar,
+# isso evita que eles subam para o GitHub sem querer.
+*.pdf
+*.docx
+*.xlsx
+*.jpg
+*.png
+*.zip
+*.log
+
+# --- Exceções ---
+# Se você tiver uma pasta "assets" ou "exemplos" que DEVE ir pro Git,
+# descomente as linhas abaixo:
+#!assets/*.pdf
+#!exemplos/*.docx

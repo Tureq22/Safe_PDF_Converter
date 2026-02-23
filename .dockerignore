@@ -1,17 +1,24 @@
-# Ignorar Git e configurações de IDE
+# Git
 .git
-.vscode
-.idea
 .gitignore
-.dockerignore
 
-# Ignorar ambientes virtuais locais (o container cria o dele)
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Ambientes Virtuais (MUITO IMPORTANTE ignorar no Docker)
 venv
 .venv
 env
-__pycache__
+.env
 
-# Ignorar arquivos temporários ou de saída
-*.zip
-*.pdf
-*.docx
+# Arquivos do projeto que o container não precisa
+README.md
+Dockerfile
+.dockerignore
+
+# IDEs
+.vscode
+.idea

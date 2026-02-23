@@ -238,7 +238,7 @@ menu = st.sidebar.radio(
     "Menu de Ferramentas",
     [
         "Word para PDF", "Excel para PDF", "PDF para Word", "JPG para PDF",
-        "Juntar PDFs", "Dividir PDF", "Comprimir PDF", "Girar PDF", "Reordenar"
+        "Juntar PDFs", "Dividir PDF", "Comprimir PDF", "Girar PDF", "Editar (Reordenar)" # <- NOME PADRONIZADO AQUI
     ]
 )
 
@@ -374,4 +374,4 @@ if files:
 
 # --- Footer ---
 st.markdown("---")
-st.caption(" Segurança: Os arquivos são processados em memória e descartados após a conversão.")
+st.caption(" Segurança: Os arquivos são processados em memória e descartados após conversão")
